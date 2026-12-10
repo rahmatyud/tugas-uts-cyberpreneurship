@@ -95,10 +95,19 @@ footer{max-width:960px;margin:72px auto 0;padding:24px 20px 40px;border-top:1px 
       // Satu baris = satu pertemuan: [nomor, "judul", "ringkasan"]
       // Nama file PDF mengikuti nomor: pdf/tugas-1.pdf, pdf/tugas-3.pdf, dst.
       const daftarTugas = [
-        [1, "Judul materi pertemuan 1", "Ringkasan singkat materi."],
-        [3, "Judul materi pertemuan 3", "Ringkasan singkat materi."],
-        [4, "Judul materi pertemuan 4", "Ringkasan singkat materi."],
-      ];
+  [1,  "Judul materi pertemuan 1",  "Ringkasan singkat materi."],
+  [3,  "Judul materi pertemuan 3",  "Ringkasan singkat materi."],
+  [4,  "Judul materi pertemuan 4",  "Ringkasan singkat materi."],
+  [5,  "Judul materi pertemuan 5",  "Ringkasan singkat materi."],
+  [6,  "Judul materi pertemuan 6",  "Ringkasan singkat materi."],
+  [7,  "Judul materi pertemuan 7",  "Ringkasan singkat materi."],
+  [8,  "Judul materi pertemuan 8",  "Ringkasan singkat materi."],
+  [9,  "Judul materi pertemuan 9",  "Ringkasan singkat materi."],
+  [10, "Judul materi pertemuan 10", "Ringkasan singkat materi."],
+  [11, "Judul materi pertemuan 11", "Ringkasan singkat materi."],
+  [12, "Judul materi pertemuan 12", "Ringkasan singkat materi."],
+  [13, "Judul materi pertemuan 13", "Ringkasan singkat materi."],
+];
       // ===== BAGIAN BAWAH TIDAK PERLU DIUBAH =====
       document.getElementById("daftar-tugas").innerHTML = daftarTugas.map(([no, judul, ringkasan]) => `
         <article class="item">
